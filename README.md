@@ -1,7 +1,7 @@
 # Site de l'école Sacré-Cœur La Salle, Nantes
 
 Proposition de refonte du site de l'école, portée par le pôle communication de l'APEL.
-Démonstration : https://charlusminus.github.io/sacre-coeur-zola-site/ (non indexée).
+Démonstration : https://paktiz.github.io/sacre-coeur-zola-site/ (non indexée).
 
 ## Ce que c'est
 Un site statique (Astro), pensé d'abord pour le téléphone et pour les familles qui cherchent une

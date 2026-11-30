@@ -1,7 +1,7 @@
 # CLAUDE.md : site de l'école Sacré-Cœur La Salle, Nantes
 
 Dépôt **public** (GitHub Pages) du site de démonstration. Le contexte (discovery, benchmark,
-décisions, routine d'itération) est dans le dépôt privé `charlusminus/sacre-coeur-zola`.
+décisions, routine d'itération) est dans le dépôt privé `Paktiz/sacre-coeur-zola`.
 
 ## Règles
 - **En ligne sur sacrecoeurzola.fr depuis le 19/10/2026** (feu vert de la direction, workflow « Production OVH »,
