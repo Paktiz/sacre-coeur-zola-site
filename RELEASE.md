@@ -10,7 +10,7 @@ Jamais de commit/push direct sur `main`. Toute modif → branche + PR. `main` pr
 2. **Vérif locale** : console propre ; POST lead atteint le backend (marqueur test) ; i18n si applicable ; responsive ; **bump cache-bust** `?v=AAAAMMJJx` si assets changés.
 3. `git push -u origin feat/…` puis `gh pr create --fill`. Feu vert avant merge.
 4. Merge `main` → l'Action Pages déploie ; run **vert**.
-5. **Smoke test prod** : https://charlusminus.github.io/sacre-coeur-zola-site/ → charge, accueil, inscriptions et agenda répondent, formulaire de démonstration.
+5. **Smoke test prod** : https://paktiz.github.io/sacre-coeur-zola-site/ → charge, accueil, inscriptions et agenda répondent, formulaire de démonstration.
 6. **Commits orphelins** : `node tools/check-orphans.js` → doit sortir vert.
 7. **Rollback** : `git revert -m 1 <sha-merge>` + push.
 

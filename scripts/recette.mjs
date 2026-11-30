@@ -14,7 +14,7 @@ import { execFileSync } from 'node:child_process';
 import { chromium } from '/opt/node22/lib/node_modules/playwright/index.mjs';
 
 const BASE = '/sacre-coeur-zola-site/';
-const EN_LIGNE = 'https://charlusminus.github.io' + BASE;
+const EN_LIGNE = 'https://paktiz.github.io' + BASE;
 const AXE = readFileSync('node_modules/axe-core/axe.min.js', 'utf8');
 const erreurs = [];
 const avertissements = [];
