@@ -71,7 +71,7 @@ public : le site le lit sans jeton.
   https://sacrecoeurzola.sanity.studio à chaque modification de `studio/`. Le jeton doit avoir le
   droit « Deploy Studio » (ou être Administrateur) ; sinon, un jeton dédié.
 - [x] **Webhook** (19/10/2026, vérifié : une publication remet le site à jour en moins d'une minute ; jeton GitHub valable un an, à renouveler en octobre 2027) : projet > API > Webhooks > « Create webhook » : URL
-  `https://api.github.com/repos/charlusminus/sacre-coeur-zola-site/dispatches`, méthode POST, jeu
+  `https://api.github.com/repos/Paktiz/sacre-coeur-zola-site/dispatches`, méthode POST, jeu
   `production`, déclencheur création, mise à jour et suppression, filtre
   `_type in ["actualite","evenement","menu","parametres","questionsFrequentes","pageEcole","pageVieScolaire","pageCantine","pageEcoEcole","pagePastorale","pageApel","pageTarifs"]`, projection
   `{"event_type": "sanity"}`, en-têtes `Authorization: Bearer <jeton GitHub>` (jeton à grain fin,
