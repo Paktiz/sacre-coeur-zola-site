@@ -24,6 +24,10 @@ for (const [ancien, cible] of Object.entries(carte.pages)) rediriger(`^${echappe
 // Les adresses des actualités viennent des titres saisis dans Sanity : sans Sanity (démo locale), on les saute.
 if (process.env.PUBLIC_CONTENU === 'sanity') for (const [ancien, cible] of Object.entries(carte.articles)) rediriger(`^${echapper(ancien)}/?$`, `actualites/${cible}/`);
 for (const [motif, cible] of Object.entries(carte.motifs)) rediriger(motif, cible);
+// Dossiers qui ne servent que des fichiers ou des pages filles, sans page d'index : sans redirection,
+// « Options -Indexes » y répond 403 (cas de /actualites/, en remontant le fil d'une actualité).
+for (const [dossier, cible] of Object.entries({ actualites: 'agenda/', 'menus-cantine': 'cantine/' }))
+  if (!existe(dossier)) rediriger(`^${dossier}/?$`, cible);
 const supprimees = carte.supprimees.map((a) => `RewriteRule ^${echapper(a)}/?$ - [G,L]`);
 
 const htaccess = `# Généré par scripts/htaccess.mjs : ne pas modifier sur le serveur.
